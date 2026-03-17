@@ -1,0 +1,23 @@
+Create a calculator using js,css and html.
+
+Project Structure:
+calculator/
+├── index.html
+├── style.css
+└── app.js
+
+HTML: The index.html file sets up the structure of the calculator. 
+It includes an input field for the screen and buttons for the numbers and operations.
+
+SS: The style.css file styles the calculator, making it look clean and modern. 
+It defines the layout, colors, and overall appearance.
+
+JavaScript: The app.js file adds interactivity. It handles button clicks, updates the screen with input values, 
+performs calculations using the eval function, and clears the screen when needed.
+
+https://medium.com/@kshitijsharma94/building-a-simple-calculator-with-html-css-and-javascript-1bda25ce3d80
+https://www.w3schools.com/w3css/w3css_cards.asp
+
+https://www.sae.edu.za/animation-courses/?creative=596005142838&keyword=&matchtype=&network=&device=c&utm_term=&utm_campaign=Online_All_SA_DGen&utm_source=adwords&utm_medium=ppc&hsa_acc=9570632495&hsa_cam=17138596954&hsa_grp=139868208601&hsa_ad=596005142838&hsa_src=&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=2&gclid=CjwKCAjwpMTCBhA-EiwA_-MsmaTpUYAKbi3AwsuuKvs38vkqwTfKPT-AkE9u4IpDjoc6SAvWCyJnChoCD3wQAvD_BwE
+https://dev.to/chrisblakely01/let-s-build-a-basic-calculator-using-flexbox-and-vanilla-javascript-5f9l
+https://dev.to/chrisblakely01/let-s-build-a-basic-calculator-using-flexbox-and-vanilla-javascript-5f9l
